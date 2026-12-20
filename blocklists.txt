@@ -28,3 +28,8 @@ https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimet
 
 # Added 2026-12-07: Prigent-Ads ad domains via Firebog (ticked; Univ. Toulouse Capitole upstream, updated 2026-12-06)
 https://v.firebog.net/hosts/Prigent-Ads.txt
+
+# Added 2026-12-20: AdAway default ad/tracker blocklist (Firebog ticked, hosts format, updated 2026-12-15)
+https://adaway.org/hosts.txt
+# Added 2026-12-20: Dandelion Sprout's Anti-Malware List (Firebog ticked, hosts format, actively maintained)
+https://raw.githubusercontent.com/DandelionSprout/adfilt/master/Alternate%20versions%20Anti-Malware%20List/AntiMalwareHosts.txt

@@ -43,3 +43,8 @@ https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt
 https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake-onlydomains.txt
 # Added 2026-12-22: Prigent-Crypto cryptojacking domains via Firebog (ticked; Univ. Toulouse Capitole upstream, updated 2026-12-21)
 https://v.firebog.net/hosts/Prigent-Crypto.txt
+
+# Added 2026-12-23: CyberHost.uk Malware and Phishing Blocklist (Firebog ticked, updated daily)
+https://lists.cyberhost.uk/malware.txt
+# Added 2026-12-23: AssoEchap Stalkerware Indicators (Firebog ticked, Coalition Against Stalkerware IOCs)
+https://raw.githubusercontent.com/AssoEchap/stalkerware-indicators/master/generated/hosts

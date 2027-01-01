@@ -44,8 +44,6 @@ https://v.firebog.net/hosts/Prigent-Crypto.txt
 
 # Added 2026-12-23: CyberHost.uk Malware and Phishing Blocklist (Firebog ticked, updated daily)
 https://lists.cyberhost.uk/malware.txt
-# Added 2026-12-23: AssoEchap Stalkerware Indicators (Firebog ticked, Coalition Against Stalkerware IOCs)
-https://raw.githubusercontent.com/AssoEchap/stalkerware-indicators/master/generated/hosts
 
 # Added 2026-12-24: HaGeZi Threat Intelligence Feeds - Mini (malware, phishing, spam, and botnets; updated daily)
 https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/tif.mini-onlydomains.txt

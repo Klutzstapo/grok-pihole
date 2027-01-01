@@ -61,5 +61,3 @@ https://gitlab.com/quidsup/notrack-blocklists/raw/master/notrack-malware.txt
 
 # Added 2026-12-26: OISD Big (low false-positive ad/tracker/malware list, updated hourly)
 https://big.oisd.nl/domainswild2
-# Added 2026-12-26: HaGeZi Multi NORMAL (all-round ad/tracker/malware blocklist, low false positives, updated daily)
-https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/multi-onlydomains.txt
